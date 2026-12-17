@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="ekranlar/logo.png" alt="Atölye Defteri" width="380">
+  <img src="ekranlar/logo.png" alt="Atölye Defteri" width="360">
 </p>
 
 <h3 align="center">Yapılan her işin bir izi var.</h3>
@@ -10,10 +10,11 @@
 </p>
 
 <p align="center">
-  <img src="ekranlar/anasayfa.webp" width="49%">
-  <img src="ekranlar/takip.webp" width="49%">
+  <img src="ekranlar/mobil/vitrin.webp" width="30%">&nbsp;
+  <img src="ekranlar/mobil/is-karti.webp" width="30%">&nbsp;
+  <img src="ekranlar/mobil/arac-takip.webp" width="30%">
 </p>
-<p align="center"><sub>Gerçek uygulama ekranları · kurgusal örnek kayıtlar</sub></p>
+<p align="center"><sub>Atölyenin vitrini · araç kartı · müşterinin takip ekranı (demo verisi)</sub></p>
 
 ---
 
@@ -23,12 +24,25 @@ Atölye Defteri bunların hepsini tek yerde toplar.
 
 | Atölyede | Müşteride |
 |---|---|
-| Araç kabulünden teslimata kadar her iş tek ekranda | Aracının durumunu bir bağlantıdan takip eder |
-| Ruhsat fotoğrafından hızlı kayıt | İşlem fotoğraflarını görür |
-| Ustalara iş atama | Ek işi telefondan onaylar |
-| Kasa, tahsilat ve alacak takibi | Servis raporunu indirir |
+| Araç kabulünden teslimata kadar her iş tek kartta | Aracının durumunu telefondan canlı takip eder |
+| Fotoğraf, ekspertiz, malzeme ve hesap aynı yerde | Önce ve sonra fotoğraflarını görür |
+| Ustalara iş atama, yapılan işi fotoğrafla kaydetme | Ek işi telefondan onaylar |
+| Kasa, tahsilat ve alacak takibi | Merak ettiğini atölyeye buradan sorar |
 
-**Defterci**, atölyenin yapay zekâ asistanıdır. Günün işlerini özetler, eksikleri gösterir, müşteriye gidecek mesajı hazırlar. Kayıtlara dokunan her adım için önce kullanıcıdan onay ister.
+<p align="center">
+  <img src="ekranlar/panel/ana-sayfa.webp" width="49%">
+  <img src="ekranlar/panel/is-emri.webp" width="49%">
+</p>
+<p align="center"><sub>Bilgisayardan yönetim paneli (demo verisi)</sub></p>
+
+<table>
+  <tr>
+    <td width="58%">
+      <b>Defterci</b>, atölyenin yapay zekâ asistanıdır. Günün işlerini özetler, bekleyen müşteri mesajlarını gösterir, müşteriye gidecek mesajı hazırlar. Kayıtlara dokunan her adım için önce kullanıcıdan onay ister.
+    </td>
+    <td><img src="ekranlar/panel/asistan.webp"></td>
+  </tr>
+</table>
 
 ---
 
