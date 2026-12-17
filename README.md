@@ -116,7 +116,7 @@ Canlıda yaşanan olaylardan çıkan dersler: [docs/canlidan-dersler.md](docs/ca
 
 ## Geliştiren
 
-**Muhammed Said Tunç**: Kurucu & Full Stack Geliştirici · [LinkedIn](https://www.linkedin.com/in/saidtunc/) · [atolyedefteri.com](https://atolyedefteri.com)
+**Muhammed Said Tunç**: Full Stack Geliştirici · [LinkedIn](https://www.linkedin.com/in/saidtunc/) · [atolyedefteri.com](https://atolyedefteri.com)
 
 
 ---
